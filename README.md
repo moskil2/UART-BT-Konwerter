@@ -130,6 +130,19 @@ In short:
 5. **Module to controller:** BT-06 TXD directly to HIGO pin 4 (RxD).
 6. Insulate everything - P+ is battery voltage.
 
+### Build photos
+
+The same photos as in [Manual 2](docs/02-build-and-solder.md), in build order. The manual explains each step.
+
+| | |
+|---|---|
+| <img src="docs/img/Lutowanie/0.jpeg" alt="Parts" width="380"><br>Parts | <img src="docs/img/Lutowanie/1.jpeg" alt="R2 between the RXD and GND pads" width="380"><br>R2 between the RXD and GND pads |
+| <img src="docs/img/Lutowanie/2.jpeg" alt="Step-down converter on the back of the module" width="380"><br>Step-down converter on the back of the module | <img src="docs/img/Lutowanie/3.jpg" alt="Module wrapped in Kapton tape, R2 at the pads" width="380"><br>Module wrapped in Kapton tape, R2 at the pads |
+| <img src="docs/img/Lutowanie/4.jpeg" alt="OUT+ to VCC" width="380"><br>OUT+ to VCC | <img src="docs/img/Lutowanie/5.jpeg" alt="OUT- to GND" width="380"><br>OUT- to GND |
+| <img src="docs/img/Lutowanie/6.jpeg" alt="R1 soldered to the RXD pad" width="380"><br>R1 soldered to the RXD pad | <img src="docs/img/Lutowanie/7.jpeg" alt="HIGO cable wires soldered on" width="380"><br>HIGO cable wires soldered on |
+| <img src="docs/img/Lutowanie/10.jpeg" alt="Close-up: R1 under the yellow heat-shrink, wires to IN+ and IN-" width="380"><br>Close-up: R1 under the yellow heat-shrink, wires to IN+ and IN- | <img src="docs/img/Lutowanie/8.jpeg" alt="Finished converter, with a 2 euro coin for size" width="380"><br>Finished converter, with a 2 euro coin for size |
+| <img src="docs/img/Lutowanie/9.jpeg" alt="Finished converter, side view" width="380"><br>Finished converter, side view | <img src="docs/img/Lutowanie/11.jpeg" alt="3D-printed enclosure" width="380"><br>3D-printed enclosure |
+
 ## Step 3: Connect EggSPEED
 
 1. Plug the converter into the controller (battery connected). The controller wakes up and the
