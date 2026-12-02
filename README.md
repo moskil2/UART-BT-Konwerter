@@ -204,3 +204,7 @@ A 10kΩ/22kΩ divider has about the same ratio, but loads the controller's TxD a
 less, so the signal no longer sags. With it, the BT-06 RXD idles at **2.95V** (measured) and the
 controller's replies come through reliably. At 1200 baud the higher resistor values have no
 effect on the signal timing.
+
+## 3D-printed enclosure
+
+STL files for the enclosure are on Thingiverse: https://www.thingiverse.com/thing:7443167
